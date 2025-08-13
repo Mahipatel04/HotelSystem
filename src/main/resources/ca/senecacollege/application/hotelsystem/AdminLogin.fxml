@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Pos?>
+
+<VBox xmlns="http://javafx.com/javafx/23.0.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ca.senecacollege.application.controller.AdminLoginController"
+      alignment="CENTER"
+      spacing="15"
+      prefWidth="400"
+      prefHeight="300">
+
+    <padding>
+        <Insets top="20" bottom="20" left="30" right="30"/>
+    </padding>
+
+    <Label text="🔐 Admin Login" style="-fx-font-size: 20px; -fx-font-weight: bold;" />
+
+    <Label text="(For authorized staff only)" style="-fx-font-size: 11px; -fx-text-fill: #888;" />
+
+    <TextField fx:id="usernameField" promptText="Username" prefWidth="250" />
+    <PasswordField fx:id="passwordField" promptText="Password" prefWidth="250" />
+
+    <Label fx:id="errorLabel" text="" style="-fx-text-fill: red;" />
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Login" fx:id="loginButton" onAction="#handleLoginButtonAction" prefWidth="100"/>
+        <Button text="Cancel" fx:id="cancelButton" onAction="#handleCancelButtonAction" prefWidth="100"/>
+    </HBox>
+</VBox>

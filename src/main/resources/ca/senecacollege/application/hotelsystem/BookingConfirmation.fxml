@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Pos?>
+
+<VBox xmlns="http://javafx.com/javafx/23.0.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ca.senecacollege.application.controller.BookingConfirmationController"
+      alignment="CENTER"
+      spacing="15"
+      prefWidth="600"
+      prefHeight="450">
+
+    <padding>
+        <Insets top="20" bottom="20" left="30" right="30"/>
+    </padding>
+
+    <Label text="Booking Confirmation" style="-fx-font-size: 20px; -fx-font-weight: bold;" />
+
+    <TextArea fx:id="bookingSummaryArea"
+              prefRowCount="8"
+              wrapText="true"
+              editable="false"
+              style="-fx-background-color: #f0f0f0;"
+              prefWidth="500"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Back" fx:id="backButton" onAction="#handleBackButtonAction" prefWidth="100" />
+        <Button text="Confirm Booking" fx:id="confirmButton" onAction="#handleConfirmBookingButtonAction" prefWidth="150" />
+    </HBox>
+</VBox>

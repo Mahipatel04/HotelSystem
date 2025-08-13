@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="TOP_CENTER" prefHeight="450" prefWidth="600" spacing="15" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+
+    <padding>
+        <Insets bottom="20" left="20" right="20" top="20" />
+    </padding>
+
+    <Label style="-fx-font-size: 22px; -fx-font-weight: bold;" text="🛏️ All Rooms" />
+
+    <TableView fx:id="roomTable" prefHeight="350" prefWidth="550">
+        <columns>
+            <TableColumn fx:id="roomNumberCol" prefWidth="100" text="Room #" />
+            <TableColumn fx:id="typeCol" prefWidth="120" text="Room Type" />
+            <TableColumn fx:id="priceCol" prefWidth="136.79998779296875" text="Price" />
+            <TableColumn fx:id="statusCol" prefWidth="203.2000732421875" text="Availability" />
+        </columns>
+    </TableView>
+
+    <Button fx:id="backButton" alignment="CENTER" text="Back to Dashboard" />
+
+</VBox>

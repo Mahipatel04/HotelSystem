@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="TOP_CENTER" prefHeight="450" prefWidth="600" spacing="15" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+
+    <padding>
+        <Insets bottom="20" left="20" right="20" top="20" />
+    </padding>
+
+    <Label style="-fx-font-size: 22px; -fx-font-weight: bold;" text="📊 Guest Report" />
+
+    <TableView fx:id="reportTable" prefHeight="300" prefWidth="550">
+        <columns>
+            <TableColumn fx:id="nameCol" prefWidth="120" text="Name" />
+            <TableColumn fx:id="roomCol" prefWidth="80" text="Room" />
+            <TableColumn fx:id="stayCol" prefWidth="100" text="Stay Duration" />
+            <TableColumn fx:id="chargesCol" prefWidth="80" text="Charges" />
+            <TableColumn fx:id="paidCol" prefWidth="80" text="Paid" />
+            <TableColumn fx:id="dueCol" prefWidth="99.20001220703125" text="Due" />
+        </columns>
+    </TableView>
+
+    <HBox alignment="CENTER" spacing="10">
+        <Button fx:id="exportPdfButton" text="Export to PDF" />
+        <Button fx:id="backButton" text="Back to Dashboard" />
+    </HBox>
+
+</VBox>

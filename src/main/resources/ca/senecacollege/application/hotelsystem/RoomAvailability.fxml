@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="TOP_CENTER" prefHeight="500" prefWidth="650" spacing="20" style="-fx-background-color: #f4f7f9;"
+      xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ca.senecacollege.application.controller.RoomAvailabilityController">
+
+    <padding>
+        <Insets top="30" bottom="30" left="40" right="40"/>
+    </padding>
+
+    <Label text="🏨 Room Availability" style="-fx-text-fill: #2c3e50; -fx-font-weight: bold;">
+        <font>
+            <Font size="26.0" />
+        </font>
+    </Label>
+    <Label text="Current status of all rooms in the hotel." style="-fx-text-fill: #7f8c8d; -fx-font-size: 14px;" />
+
+    <TableView fx:id="roomTable" prefHeight="300" prefWidth="600" style="-fx-background-color: white; -fx-border-color: #ecf0f1; -fx-border-radius: 8;">
+        <columns>
+            <TableColumn fx:id="roomNumberColumn" text="Room Number" prefWidth="120" />
+            <TableColumn fx:id="roomTypeColumn" text="Room Type" prefWidth="150" />
+            <TableColumn fx:id="capacityColumn" text="Capacity" prefWidth="100" />
+            <TableColumn fx:id="priceColumn" text="Price per Night" prefWidth="130" />
+            <TableColumn fx:id="availabilityColumn" text="Availability" prefWidth="100" />
+        </columns>
+        <columnResizePolicy>
+            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+        </columnResizePolicy>
+    </TableView>
+
+    <Button fx:id="backButton" onAction="#handleBackButtonAction" text="Back to Dashboard" prefWidth="200" style="-fx-background-color: #34495e; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5;">
+        <VBox.margin>
+            <Insets top="10.0" />
+        </VBox.margin>
+    </Button>
+</VBox>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Pos?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/23.0.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ca.senecacollege.application.controller.StayDurationController"
+      alignment="CENTER"
+      spacing="20"
+      prefWidth="400"
+      prefHeight="350">
+
+    <padding>
+        <Insets top="30" bottom="30" left="30" right="30"/>
+    </padding>
+
+    <Label text="📅 Stay Duration"
+           style="-fx-font-size: 18px; -fx-font-weight: bold;" />
+
+    <HBox spacing="10" alignment="CENTER">
+        <Label text="Check-In:" />
+        <DatePicker fx:id="checkInDate" />
+    </HBox>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Label text="Check-Out:" />
+        <DatePicker fx:id="checkOutDate" />
+    </HBox>
+
+    <HBox spacing="15" alignment="CENTER">
+        <Button text="Back"
+                fx:id="backButton"
+                onAction="#handleBackButtonAction"
+                prefWidth="100"
+                style="-fx-background-color: #95a5a6; -fx-text-fill: white;" />
+        <Button text="Select Room"
+                fx:id="selectRoomButton"
+                onAction="#handleSelectRoomButtonAction"
+                prefWidth="140"
+                style="-fx-background-color: #4CAF50; -fx-text-fill: white;" />
+    </HBox>
+</VBox>

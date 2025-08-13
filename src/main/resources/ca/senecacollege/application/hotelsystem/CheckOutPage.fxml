@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="TOP_CENTER" prefHeight="500" prefWidth="600" spacing="20" style="-fx-background-color: #f4f7f9;"
+      xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ca.senecacollege.application.controller.CheckOutController">
+
+    <padding>
+        <Insets top="30" bottom="30" left="40" right="40"/>
+    </padding>
+
+    <Label text="➡️ Guest Check Out" style="-fx-text-fill: #2c3e50; -fx-font-weight: bold;">
+        <font>
+            <Font size="26.0" />
+        </font>
+    </Label>
+    <Label text="Enter guest phone number to retrieve details." style="-fx-text-fill: #7f8c8d; -fx-font-size: 14px;" />
+
+    <HBox spacing="10" alignment="CENTER" style="-fx-background-color: white; -fx-padding: 15; -fx-border-radius: 8;">
+        <Label text="Phone Number:" style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #34495e;"/>
+        <TextField fx:id="phoneNumberField" promptText="e.g., 123-456-7890" style="-fx-background-radius: 5; -fx-border-color: #bdc3c7; -fx-border-radius: 5;"/>
+        <Button fx:id="searchButton" text="Search" onAction="#handleSearchButtonAction" style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-background-radius: 5;"/>
+    </HBox>
+
+    <VBox fx:id="guestDetailsBox" spacing="10" alignment="CENTER_LEFT" style="-fx-background-color: white; -fx-padding: 15; -fx-border-color: #ecf0f1; -fx-border-radius: 8; -fx-border-width: 1;">
+        <Label fx:id="nameLabel" text="Guest Name: " style="-fx-font-size: 14px;"/>
+        <Label fx:id="roomLabel" text="Room Number: " style="-fx-font-size: 14px;"/>
+        <Label fx:id="statusLabel" text="Status: " style="-fx-font-size: 14px;"/>
+    </VBox>
+
+    <Label fx:id="errorLabel" text="" style="-fx-text-fill: red;"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button fx:id="confirmCheckOutButton" text="Confirm Check Out" prefWidth="180" onAction="#handleConfirmCheckOutButtonAction" disable="true" style="-fx-background-color: #2ecc71; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5;"/>
+        <Button fx:id="backButton" text="Back to Dashboard" prefWidth="180" onAction="#handleBackButtonAction" style="-fx-background-color: #95a5a6; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5;"/>
+    </HBox>
+</VBox>

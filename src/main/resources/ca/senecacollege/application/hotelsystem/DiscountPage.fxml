@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="TOP_CENTER" spacing="20" prefHeight="400" prefWidth="500" style="-fx-background-color: #f4f7f9;"
+      xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ca.senecacollege.application.controller.DiscountController">
+
+    <padding>
+        <Insets top="30" right="30" bottom="30" left="30"/>
+    </padding>
+
+    <Label text="Apply Guest Discount" style="-fx-text-fill: #2c3e50; -fx-font-weight: bold;">
+        <font>
+            <Font size="24.0" />
+        </font>
+    </Label>
+
+    <Label fx:id="statusLabel" text="" style="-fx-text-fill: red;" />
+
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Guest Phone Number:" prefWidth="150"/>
+        <TextField fx:id="phoneNumberField" promptText="e.g., 123-456-7890" HBox.hgrow="ALWAYS"/>
+        <Button fx:id="searchButton" text="Search" onAction="#handleSearchButton" style="-fx-background-color: #3498db; -fx-text-fill: white;"/>
+    </HBox>
+
+    <VBox fx:id="discountForm" spacing="10" visible="false">
+        <Label text="Discount Details" style="-fx-font-weight: bold;"/>
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="Discount Percentage:" prefWidth="150"/>
+            <TextField fx:id="discountField" promptText="e.g., 10.5" HBox.hgrow="ALWAYS"/>
+        </HBox>
+        <Label text="Reason:"/>
+        <TextArea fx:id="reasonArea" promptText="Enter a reason for the discount (optional)..." prefHeight="80"/>
+    </VBox>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button fx:id="applyButton" text="Apply Discount" onAction="#handleApplyButton" disable="true" style="-fx-background-color: #2ecc71; -fx-text-fill: white;"/>
+        <Button fx:id="backButton" text="Back to Dashboard" onAction="#handleBackButton" style="-fx-background-color: #95a5a6; -fx-text-fill: white;"/>
+    </HBox>
+
+</VBox>

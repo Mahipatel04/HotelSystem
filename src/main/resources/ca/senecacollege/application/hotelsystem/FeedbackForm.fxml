@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Pos?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      alignment="TOP_CENTER"
+      spacing="20"
+      prefWidth="500"
+      prefHeight="500"
+      fx:controller="ca.senecacollege.application.controller.GuestFeedbackController">
+
+    <padding>
+        <Insets top="25" bottom="25" left="25" right="25"/>
+    </padding>
+
+    <Label text="📝 Guest Feedback"
+           style="-fx-font-size: 20px; -fx-font-weight: bold;" />
+
+    <VBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Phone Number:" />
+        <TextField fx:id="idField" promptText="Enter your Phone number" />
+        <Button fx:id="validateButton" text="Check Eligibility" onAction="#handleValidateButton" />
+        <Label fx:id="statusLabel" text="" style="-fx-text-fill: red;" />
+    </VBox>
+
+    <VBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Your Experience:" />
+        <TextArea fx:id="feedbackArea" promptText="Write your feedback here..."
+                  prefRowCount="5" prefWidth="400"/>
+    </VBox>
+
+    <Button text="Submit Feedback"
+            fx:id="submitButton"
+            onAction="#handleSubmitButton"
+            disable="true"
+            style="-fx-background-color: #4CAF50; -fx-text-fill: white;"/>
+
+    <Button text="Back to Main Menu"
+            fx:id="backButton"
+            onAction="#handleBackButton"/>
+
+</VBox>
